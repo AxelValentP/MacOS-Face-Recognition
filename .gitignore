@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Python env for the model converter
+tools/.venv/
+__pycache__/
+
+# Local Claude Code settings
+.claude/settings.local.json
